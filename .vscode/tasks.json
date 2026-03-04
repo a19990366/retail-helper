@@ -1,0 +1,31 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "clean dist and build",
+            "type": "shell",
+            "command": "powershell",
+            "args": [
+                "-Command",
+                "If (Test-Path 'dist') { Remove-Item -Recurse -Force dist }; If (Test-Path 'build') { Remove-Item -Recurse -Force build }"
+            ],
+            "group": "build",
+            "problemMatcher": []
+        },
+        // pyinstaller --onefile --noconsole --add-data "ui;ui" --add-data "utils;utils" --add-data "assets/logo.png;assets" --hidden-import=psutil --icon=assets/logo.ico --manifest=app.manifest main.py
+        {
+            "label": "Build Application",
+            "type": "shell",
+            "command": "pyinstaller",
+            "args": [
+                "retail-helper.spec"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "dependsOn": "clean dist and build",  // 設定為先清理再打包
+            "problemMatcher": []
+        }
+    ]
+}

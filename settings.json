@@ -1,0 +1,67 @@
+{
+    "pos_path": "D:/digiwin_tools/POSNEW/configure.ini",
+    "server_ips": [
+        {
+            "name": "local",
+            "ip": "localhost:8060",
+            "desc": "本地測試"
+        },
+        {
+            "name": "157T",
+            "ip": "10.40.46.157:9060",
+            "desc": "157-開發區"
+        },
+        {
+            "name": "157RT",
+            "ip": "10.40.46.157:8060",
+            "desc": "157-測試區"
+        },
+        {
+            "name": "133R",
+            "ip": "10.40.43.133:8060",
+            "desc": "133-正式區"
+        },
+        {
+            "name": "194",
+            "ip": "10.40.40.194:8060",
+            "desc": "194-T100測試區"
+        },
+        {
+            "name": "local_MS",
+            "ip": "localhost:8062",
+            "desc": "本地測試-MSSQL"
+        },
+        {
+            "name": "133MSSQL",
+            "ip": "10.40.43.133:9060",
+            "desc": "133-MSSQL區"
+        }
+    ],
+    "machine_codes": [
+        {
+            "name": "BK01_18669",
+            "machine_code": "82b204df-0d8f-48a7-ab5c-91fb9ddabb35",
+            "desc": "觸屏先結-T, RT, R"
+        },
+        {
+            "name": "BK09_18669a",
+            "machine_code": "8469be8f-9714-49cf-b343-1391a11a19f9",
+            "desc": "桌台後結-RT, R"
+        },
+        {
+            "name": "BK10_18669b",
+            "machine_code": "07d3fe1a-0dcc-4976-9a14-e136f79b82d0",
+            "desc": "桌台先結-RT, R"
+        },
+        {
+            "name": "15890A_18669c",
+            "machine_code": "3fceaf9f-fb33-466f-939f-1886d94f5e56",
+            "desc": "觸屏先結-RT, R"
+        },
+        {
+            "name": "401101_18669",
+            "machine_code": "5a22e957-c5e5-4c5b-8e86-f5c1c9b81214",
+            "desc": "V2_XJ"
+        }
+    ]
+}
